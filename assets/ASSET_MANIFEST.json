@@ -1,0 +1,560 @@
+{
+  "generatedAt": "2026-12-29T12:03:08.721Z",
+  "targetEngine": "Godot 4.3 Mobile",
+  "totalAssets": 29,
+  "assets": [
+    {
+      "id": "sk_94809d21d7aa4cfe9b658a111b35a42c",
+      "name": "landscape forest & mountains",
+      "category": "environment",
+      "source": "sketchfab",
+      "uid": "94809d21d7aa4cfe9b658a111b35a42c",
+      "fallbackUids": [
+        "27b7e06431f244ef84e28bada7560c98",
+        "9fa3c56fd32746bcb0e06cd2c4229ca0",
+        "dd37769bdc0148a988535f893d01c551",
+        "446f36f2ccb54cf1bc090cd5bc25dce1",
+        "6dff907d427f4c9f8d301075f8019c82",
+        "1dbff009f52f4f6b8f569be1a1e15c63",
+        "61f8c7817fe6457fb26e4814cfc48a3f",
+        "2f109ba713fe455b959e4d79676b5c2d",
+        "013eac9da6114be0b32bab4008957ab7",
+        "550d7edf4bcb4e79acd4a1bd13c4b5ba",
+        "d8c7c59079c649bfb96ab31afa919378",
+        "630c92c7ad7343a3b04b187f60965856"
+      ],
+      "targetResPath": "res://assets/models/core_world_map_3.glb",
+      "viewerUrl": "https://sketchfab.com/3d-models/none-94809d21d7aa4cfe9b658a111b35a42c",
+      "downloadUrl": "https://sketchfab-prod-media.s3.amazonaws.com/archives/94809d21d7aa4cfe9b658a111b35a42c/glb/7022f0a319fa4b6e9fee579518783226/landscape_forest__mountains.glb?AWSAccessKeyId=ASIAZ4EAQ242ODZ2QMWJ&Signature=0cyCYZeF9zNRkf4SNnTnAzP%2Fm5c%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEAsaCWV1LXdlc3QtMSJGMEQCIBvWt84W6AMzxOTs8fUtmgbNkzFf0mNmY%2BpZTr1hZha%2BAiBIetfGXlBuV%2B7UXT62cbT9MuPMX5fvQEyWjlMfn%2FPgNirKBQjU%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F8BEAAaDDY3ODg3NDM3MTg5MiIMflAFB2k7Ig6A8EIvKp4FHV3%2FoETiAmpGFIHQhPvTBhHFXA%2Fk1ZVRH9nEFIHTbX7KZQd6o49ch73TAoKeEQtTsQpVSlmAmXGtZud8XtsFsTFYmTOEPwienM2hCoIzV2%2BRiUEn0fsvpR%2FQkpQcbEqhWcFiR0DVIB0EiA%2B7PbXr1bVOB%2BxQuxL%2FCjZMpEvqNOCkSESLtnesljlufzdIKCHNf8Qx9wuguyBr%2F3qpfDRWOoUjTX20aYOLorq964pGwxPJDnYbFPfuiBNhsiUvi2gCoSkj7Nx2YWt88i20KUU7Tf%2BJ8LGF8R6KMOV%2BwcaBaiqOBGUH%2FxzhX423fd9kfM%2B%2BV7JU4xJyH3%2B1OPAUtGuYcQ%2BBXqZ7Seek83rRebF8fvDQ86IEqy6OpPCCr7i3tcov46KU0hsmiMCwRIqLEzT1LkgscLN%2FnCuSFyeoQhI3snROE8%2BhcH%2FPrfjCDUMzWP%2BBZhC4xTzLk%2Bu7lfK4M4W0h06aCjQd8RZosbrswOMMyHJAMn2WQctcPNwRvECt8lCGTdbkkySKlrxKOlZ1dsq3Doju0t8oJrcExVMoPL2cInDkN%2BmhLHPYoCbmdlYENA9FdPsSOJTCtcR20nQN2r3Oqi6KWBSXe23A%2BkpRJ231Jfcw8L6V%2Fr9FR9B1jcINJx952WAAxGxt3Nwv15wIBoQHGmGUT1PvfecK4L0I%2B4BD1Bw3coFCQuoySnUaEr6HO91BoHw3XshEmROV4Z6XuRi4bGrpp6Zr4jFU9G6vtfkOQ5XzrozgLZjlUFGthZkDa46Bafo0PVgOELoyg5fJjCOoJkI%2B7OWnLYPoC4%2BgEVwUnc%2F0Dw0tBfp1EZAOr00HrVMJAtDZgJcTbQ2j6AZex3Y8ibi%2F6exMIV%2BZnzG1LmkbFFiVrzVYank9CdJiHbhjajCaqM7ZBjqjAftDu3IXrpIhTE2gDpgpk2iVHBkdJgm%2FR98ooIC41g0vbi2MDe3IUyMG5Au9fAJS06TNvUqjSIc8OABsK3x8vc2AtyzjdbQMTFcm98K6dsrHROH3mzRuePmV%2B91j4cX7QBI1xdCqU8a%2FY2D6fUwthkUUtt%2BivF1wdKArWriINNhZI4GOTi7hdU5joJZVBO5WR1brZ43qZjMM3GfhlirfANB17Ho%3D&Expires=1798546082"
+    },
+    {
+      "id": "sk_14941a37dcbf4efd9c1f1d713aa157de",
+      "name": "city",
+      "category": "environment",
+      "source": "sketchfab",
+      "uid": "14941a37dcbf4efd9c1f1d713aa157de",
+      "fallbackUids": [
+        "372bc495b3a941308f4a3198bc45e17b",
+        "b3dcef1c31e04dcd883f682f21617381",
+        "2bd7122c0f774cb48565187848154436",
+        "3b61335c2a004a9ea31c8dab59471222",
+        "f668f36f01d44a6cae4b6bfa2f9b3021",
+        "c356e6679e8242659adee7f6c6304c37",
+        "3c0b862c7032474ab35f90546cb797d1"
+      ],
+      "targetResPath": "res://assets/models/core_world_map_2.glb",
+      "viewerUrl": "https://sketchfab.com/3d-models/none-14941a37dcbf4efd9c1f1d713aa157de",
+      "downloadUrl": "https://sketchfab-prod-media.s3.amazonaws.com/archives/14941a37dcbf4efd9c1f1d713aa157de/glb/d1ba652afe6246c98c8237efbbbc675c/city.glb?AWSAccessKeyId=ASIAZ4EAQ242GZC7E6V2&Signature=jNXKHEmWDpEknfw28Ir8wKV81ng%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEAsaCWV1LXdlc3QtMSJHMEUCIQDlKT2qExI1SvPVfZGwn8q8lHkdwxqJxW6CvKwWWtEtLwIgWIKGJog9SxjW2f0q1wmwvf%2Bm48oKFn%2FZb5JX76Vvcd4qyQUI1P%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Nzg4NzQzNzE4OTIiDFFBFVe8SPqKSK9ZlCqdBU3CSG3UMgT%2FJlMiuVMcW4yko0fD8YQzH%2B2Mf6Ez0R8xKDCHPL20aHTMi9fsAbiMa0fNwKOVR3TjUZ90Il6vykK31uWP%2F1bfM6gA0JLNrdTIzv1Yx5QOlmDMuAUgfg3mTR0VjJSgjTjjF4puF%2BH4meRLasbByKfiPOxaCb2v2hRAZOwyZxGzyeLyPk3Na2Nj69LDa0DYFzWqVrjefHMLv60Tb%2Fs40orrYzcb3smG%2FKO%2FGgXlB0gYJ10qMNQHz%2BLrG7rXQx1l%2BBYZKsaVw3Zgu97cBym0x%2Ff3PeqlnPqSWhj8AzAC1%2FP5eIDAsjThmbmpajvGaSfGZajD2nYE7%2FdJg9h30ctTcPyfQS11XCAUO5qFETBL29EL0k5SFTvzKztaqk9Ium6Gwcjb%2F5cHzkJbFYkSF1Vq30J2MCsS04FOQG3wz%2FGs87z4JBaEcURn5yGQ6zAHbgbAo901ieYVZimtewZmu413Fc561Gv%2Fdanwze%2BJS96GGzm5cS0%2B1d7aa9%2F9%2Br133t4CBqhdor4wuFpAFHFWVjUOfa9C%2FQ%2BwEQVH6uKs%2FeHsbtugb3eQe0P%2FNYl6AfkqpmenE90E9Hmm2qgpCW5oTAuNPlQ8QeLksTVDOvKnr8C0PvEO5SNvsq94tf4AQ8jbYL3gh9gwYN8cJ%2Bi4ELrLiWEJ9vUNdxfJjD8NSn%2FM3wweSf1PM56DkKka6DYIPOHXpXU57bwU9xf8dOIWnBgHx6Ir5FsL%2FCuHNaA1PvLXFya3afgrmWuINMxuQt9yF2DzFfqhk%2F7h4d%2Bq8mfZZHhmYI1eCD5bfYqv9D5gyXeIO9fJSoH5YhxGINWDqb5X7oIgYcjEDoSC5YVjbek8SG4XpEFOT%2FBj5RUFKS6QfdXIjVklSqrUdRRAbRzCQTDvo87ZBjqiAUr0C3EcZ3QBYUkwjot2XZPgmhppKAVA46WkYuztWXDFR7E1wav%2BtPfGnsyVi%2BnYc5rxTQvgWm5CMPMlt9JmzzHQeq7BtsU48G564KL276gZ7ICw%2FMM2Ha7R1ihkh2AVriU%2FFTmr9oVrYF8OVgfDGoX1NddJ6ZqUGLaaNGgYd0AfA%2Bj%2Fr1GrdxxsupAmooJ%2BHzjih3hY4SD4fNd4IMLauIkskg%3D%3D&Expires=1798546082"
+    },
+    {
+      "id": "sk_31c1ede1fcbd49c7af85825905446ec5",
+      "name": "Full Gameready City Buildings IV [HongKong]",
+      "category": "environment",
+      "source": "sketchfab",
+      "uid": "31c1ede1fcbd49c7af85825905446ec5",
+      "fallbackUids": [
+        "d681c1a2d89e47acb03934d0a79107fd",
+        "66dcdec2a0c44d1d9cc2ee12a4abc186",
+        "01098ad7973647a9b558f41d2ebc5193",
+        "d551ce74dcd24528a05cbb0f4b7434d7",
+        "819687653df14a4a9acb267212093d1a",
+        "10f3dc23c6dc4fd99083e3128d83ee2f",
+        "001a960897dd46c9a6a439e5fb1167f8",
+        "86dff766e51d4f2084a3768be7f08b8c",
+        "4c7d4fb683864dd9899a12c68e908bdf",
+        "1be2f6d4088140629117e0a85a44511c",
+        "cb18e0e7f2f84970b6410a1510fcc722",
+        "10120500b5e041cba97ca45f8625222b"
+      ],
+      "targetResPath": "res://assets/models/core_world_map_1.glb",
+      "viewerUrl": "https://sketchfab.com/3d-models/none-31c1ede1fcbd49c7af85825905446ec5",
+      "downloadUrl": "https://sketchfab-prod-media.s3.amazonaws.com/archives/31c1ede1fcbd49c7af85825905446ec5/glb/87d9833bc4f24c9f8450748d21681025/full_gameready_city_buildings_iv_hongkong.glb?AWSAccessKeyId=ASIAZ4EAQ242EMCRYNS6&Signature=7KWSTuzI9kBfDkQ%2B%2FzJieH7D214%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEAsaCWV1LXdlc3QtMSJGMEQCIHcG0XFVEed5K9D%2F2DoU%2F5xrlB5%2B9W6sDhpl%2FIdLJY%2BmAiAbwG19AZAHqSfnLu6Iz2%2BuqoFRngFEQVtd2Xc%2BlbpmMirJBQjT%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F8BEAAaDDY3ODg3NDM3MTg5MiIM1uQTbCfM%2FLQVoY5QKp0FKy1EJU9W1QKvT2KZVKlgd9dMDZ%2BKEYV%2FkgTc8v5mSO2nOQJZv4sxjiIcagmv8jOgPAomQvylPpBW0krxjJUCo3mLPjQ90VtJmjaTE2YQa3OjhLDZCQ%2BWGk0JB0WQKHJkIpX36Cm1HO28vQOzWKzAl0daL5CObb4r5VMGbvQo1pBcj%2FSqtDtn%2FSMct2J8L0mYlqjxIRSsq60lLi0bDt68lc8iIzE6Ko7ipWki%2FzpLZN6TlVTf1hqSgWck5gfw%2FIlCQNFubTP5pMUSJcViRejQCx0vXXvhZyknI2yoC6VC7oVjbsA7yh3DhkbSXcPhm5VyVu4Rjyx9CWv1T7m1XTwT9SHsMQN7fagTilvxIhi13pEoYJlLByPBh%2F8XbVgVTpM3xPDfizJ4D6WG9RLi2wm1WCcsDnzNx9rtWVgjGyTIhqRDcRjFasKVrJVggJTQ1SSayAu1jlZ3Tax0kZYi0agcEmnDNq%2FaE6t156cUVxpavL%2Bdf%2BeqYmxNuGsZz3aHQCJPI0V%2FYuVavBhiyAx7T3fz0d3CYhsEE16SjYTMogskPnAE%2FW8tOplrulzkzyvvzDpRBkaUOjfxQER09eZ3Qf6kx0LzFlmyEg01sN0ruc0R9KgJIkmWAVINJm7obGqwI93mHQIb9IyDsHuFDveELOjD0fpBySxKTB9eEVrv3N8ISD%2BH9%2FsY%2Bco0QSr%2FLi3YMP%2FbU9slhuHWKWu4DAdRr1LRYh4xyWcn9rEpXSBaCozwVqZLVKrP3XxqLiEwhFFxHJj1vu8ypUboqUd9pSUZRouRzYAlV%2BVioDDKl3QmKdMOxgS0MtLKJmHISilqi3JPKFsF7W7yD8Y1u%2BZSlQUFvO6g3BYaBl8GGdFSisIS1rm%2FS5yVUft60fXUsCHqdPhoMNuhztkGOqMBMWrhYwwtRQlJsPULbjFMwQuBnpNI8LF25UpFkEjV6gobz1Wq2S4aGjugNFNwU766oP299wXnNGVl4i1GPzV1ZOL%2BDtk3P%2Bq7P23%2Fes0Xmn97dEmZkA8KLgq7Xr%2F5xK4EmcvSzLgHvgfdS5ao9ytII3ppYcHerHLU1COQUk5EunSh%2FrO3%2FW4X33XrkCw8g11GgD3wcKl8KZHJpQkqwjvesejltw%3D%3D&Expires=1798546082"
+    },
+    {
+      "id": "sk_30b694d1a4074855a1116a15a0f75731",
+      "name": "Postwar City - Exterior Scene",
+      "category": "environment",
+      "source": "sketchfab",
+      "uid": "30b694d1a4074855a1116a15a0f75731",
+      "fallbackUids": [
+        "1f50f0d6ec5a493d8e91d7db1106b324",
+        "a0c8f318ed6f4075a97c2e55b1272495",
+        "3260e3fef3434939bc8df94a0a15ead3",
+        "d96380fb001345cca9a9be121f3e43d5",
+        "0db322fa7a614975b83753a37c4e7350",
+        "4aace12762ee44cf97d934a6ced12e65",
+        "6e6b61361f5e483484f4c8b924a0beee"
+      ],
+      "targetResPath": "res://assets/models/world/city.glb",
+      "viewerUrl": "https://sketchfab.com/3d-models/none-30b694d1a4074855a1116a15a0f75731",
+      "downloadUrl": "https://sketchfab-prod-media.s3.amazonaws.com/archives/30b694d1a4074855a1116a15a0f75731/glb/4ce690260ccc42c0a6af2d48a7b29b1e/postwar_city_-_exterior_scene.glb?AWSAccessKeyId=ASIAZ4EAQ242PIYE4SNT&Signature=WHqXWFnJpjPJIqgVdnWLNLkkTXw%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEAsaCWV1LXdlc3QtMSJHMEUCIG8OXkWTCRLAQUgKwqZ81jxB7ZOU7Z1LuIoD3anujY5vAiEAiZFV9oCxwo4psidIuqJHNcyIEny5ZabyyyBDsMNFzlQqyQUI1P%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Nzg4NzQzNzE4OTIiDPpoWGwaXRBI4M7UrCqdBUFB8op3ekKsb%2B6H4NVs%2B4NoGrsVzU7Hzs9B57Q3hV%2Foj%2FPwfBMjl85FeN6gSnhOQ2LYercP0oUpLAapuWt4kX7ONjaOtvN9BsxU3lbsrb2aUthLUSWmlurI7cyMq9ImnGJkpufwYm4q6G07SZgJ9mfJOCuVtROGoryVczYm4TqQJFIDUSAgFopbV6fAod8R0nfXhNrpHl9DbnZ39KeIb%2FWMVratUZIq2KpaaLBy0khna7xqkG1hgjfsOhBHSM5Llbh8oX2FQTuGNZke9iYfZXk7eWJd0SDmFfTUIUc4HfL8PpWNWjAEs3NZaWxfUhp0YiVAKqtVEGzA1IEs8%2ByJkVjx8fnDNIgZd2aaG6sbezDdVUg57T6EZN5gi8hnWvkt08DLB8tK6KyokbfUcrvAUdas4xJxC8zC5IJ7ld7Vyy%2Bye8NpUlNL6nUR8aNyj%2FBpFEi%2BFdYhNeZKVR0xe5gGEHoSPxwrANrS9qDAvAMKa2Y7TtSXjBASci%2BChwAJpQfAMxlYuwI5%2BZl9ZJRmAS%2F2qTz05DiLC6xjQBUjGmndTQgJN2BnUM7ML8wNX3TSXHSHEG8Uy%2F75AlS92OYm5xwS2wfXxEZ605AezhYhQ8AKFWfNkSOVKplEHdJXwuhgh3YgaMrTGgxMXOu%2Beu7PpDxs9k5d4U7mIUb4%2BTqs8XjvG9WZ%2B3YMz%2BsoSB2xkZCiPKBEnJNkIwV%2FqGarIJoiffaOnel9iPHkD7T1y1muK3LWdCo9FP8aqsinbzUx6ST1qiLKchBNBw3JER6LSdmaw9o2cBQEZ0KcJkYOD89LwsKmlL4b0kIGh0A6j2g7SvMDApsSbQRKCT25t8NIP7XLLqcF877PzKun2fooC%2FkaHiUFd35bkjcJirqZoO8M2NI0DDCCos7ZBjqiAWhN0lhlPW3AkAGkz8uVO8%2B9i4UEL5E15E7EAnAUkXrQdBvrqe%2FppTF77L0B%2Fxs1eFSq1pg9AafglcbuI9S81LHJYAhwksOm0nZctFUEJAyWmEQMIN3FW9mhgBKjS1dlBlblK%2FLNIHZl5aYea19on6MZBNTmvX3tYfnVFPNh6lQ%2BqiYYgvYSVui9Zd6QclAcbMrJOiQTAnSvEAr89%2FUXa2f6Fw%3D%3D&Expires=1798546083"
+    },
+    {
+      "id": "sk_ffd36f67b0c8476eac5788244158394c",
+      "name": "Road / Highway",
+      "category": "environment",
+      "source": "sketchfab",
+      "uid": "ffd36f67b0c8476eac5788244158394c",
+      "fallbackUids": [
+        "f668f36f01d44a6cae4b6bfa2f9b3021",
+        "179a1e6a0a154031a60f300fc73d9dd8",
+        "da0ddea1269c4c99a76ae9e6886f2657",
+        "9558c1673bff4ec7b1c7154e4826699e",
+        "3260e3fef3434939bc8df94a0a15ead3",
+        "2cf0e0e042ba48a1b9b70ce90c6cc6ec",
+        "e03b1d2dfdc0416bb8324d15573ea60c",
+        "33c164cf9e4346d1b48eb0c49cb2643f"
+      ],
+      "targetResPath": "res://assets/models/core_world_map_4.glb",
+      "viewerUrl": "https://sketchfab.com/3d-models/none-ffd36f67b0c8476eac5788244158394c",
+      "downloadUrl": "https://sketchfab-prod-media.s3.amazonaws.com/archives/ffd36f67b0c8476eac5788244158394c/glb/a1f8536affd044d796ef72fb69e18327/road__highway.glb?AWSAccessKeyId=ASIAZ4EAQ242II7DCPMZ&Signature=aPJdoPn%2BQ3yopEk6unu8FYTN7Bs%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEAsaCWV1LXdlc3QtMSJHMEUCIAwKGjkDUb%2F7%2Fg%2BsE79zHuh9kDl3BNrUkWEcWOHPLtyIAiEApJ5VIMkz2royzLNr55AcUwvG9z1%2B5oSvr5Hfi1YWKVIqygUI1P%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Nzg4NzQzNzE4OTIiDGe0qn3L4Dz9UHjhgCqeBbmQwpHzKN9Q4DqaeM7XfvhWaCdAlGg%2BB02w0xZl4YrS9cFmZMGQFkFnSaJxbPLORn02Gt9UMMFoWHNcThM9mT%2Fp38n%2FU04UR9xsmTmXpVGG9akyjsEAbfBZE%2BVpJyQ5OQ%2BlK1MmOjrniliw5LdDEw22TQvWCRy6h1DNPyEWNnwYnHqeBS%2FjT%2F1QsRugesBHggxjbhibJCW%2B5lFb1PyK7Y29zAZ9au%2BtoteRZx0xr2N8FNYZ6sfL%2FXrQvfxQ5Ks4MW8G0jCggSTETmKkHsK0d%2FWfEJUiHOLPi8P3HnIDSfEWIhgXXw%2Fhx2eLg51ujj3n5lJPd0reMRocZFzVtRZ5wUoYcJ0C4LyoP1%2B3LL6CtBJSl6Yg7QkEekH8BnR9TQwXsnelaALYrabEOUnPhej742JbosEG5XeMbTS%2B9KDO4LP1D%2F8ilTMg3If2uviEsa2no9BHfX1fI1NEIpSzS1rB9w0K1HxucVwYqnm2C0erUGxHYHu5Dm4dgqzLfkySi1mJPojCZJaTQm%2BOb0cgAjtQSeZqf1fXLcbllKExfPXiHAcOXS8qr4PLZ6z7z2my75aTKTQIcCO85x2SyF7DI%2F17OkFnaMdqsuPJ7wKx9xcmX%2FwSmAarjpSYtKEx5CqHPHR1h2m9PplqKdaigkEfJGZc48y9PFei5TG2oAVUKbkIxujT9b1BF8bK9BcNmqpEnKHWSUVA1CIfofVaYz8DX%2FtCmQXtRgPq3QZxnU6gZCYL7QQL9hhWvW4y7YCHuJhwKC6YVpN%2BtduV20S6Wr0t6r8CBkauHse%2Bm68J7r9DM6hvWqJ1PN%2FafP3pBZ3TltYp2P5XQUradge3CIMmvbN%2BeJp60fFbDQwn1kOTChHLeBoI2uCACc6lAFM17b2aiYYcSZIwm57O2QY6ogHGlVk1wsdf%2FEc%2BFQQ5btDp1ZamCzSwxf97n%2BeZ19nQv3zY4geORiW0U9S3x%2BtzP9TP1dkTKOS6fbK8mgtASu5a%2F6ah%2BeiN6j6Ax%2BSuzN995zZPSxg%2BKWEwKvrb0uN9QnUpmIrCex5UK3%2BcRxhwkR4CGZ6keVLa88jLx0neliketqF7axDLB2W98P%2BqCFv5pliWnrfdlMSWSa%2BtXRLBBF70mO4%3D&Expires=1798546083"
+    },
+    {
+      "id": "sk_6585b5cd701d4b11a66618e20b7c8df7",
+      "name": "Miles from Spider-Man: Across The Spider Verse",
+      "category": "character",
+      "source": "sketchfab",
+      "uid": "6585b5cd701d4b11a66618e20b7c8df7",
+      "fallbackUids": [
+        "def66432d0434cceb2e2ad260a94b5af",
+        "dd631c02928540f49bab339c6adbd4ff",
+        "cdc4752c492c43559caa4cfb528000d8",
+        "2e815542505d48d8be91e9f7dbebfd0a",
+        "5d812244f02c402ba7d0747338d2183e",
+        "26bfc373b933418dad4665e54bcc6f61",
+        "f07168481ba047969512fa9c075d1181"
+      ],
+      "targetResPath": "res://assets/models/chars/player.glb",
+      "viewerUrl": "https://sketchfab.com/3d-models/none-6585b5cd701d4b11a66618e20b7c8df7",
+      "downloadUrl": "https://sketchfab-prod-media.s3.amazonaws.com/archives/6585b5cd701d4b11a66618e20b7c8df7/glb/2bea2523b7434399b384efcf96e684de/miles_from_spider-man_across_the_spider_verse.glb?AWSAccessKeyId=ASIAZ4EAQ242LIID3H3H&Signature=mkyMMb%2FfD9MgNjYbgiKK2YLT7dQ%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEAsaCWV1LXdlc3QtMSJIMEYCIQDa1N7cU%2FMgp1hh%2Ba4K2qDZHBIAFP%2BLTU0G5U3R9RizoQIhAOfogQUT9eRqLCcI5ikkLg%2B8l9%2FCiQMkxFZAIg8UFUNQKsoFCNP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEQABoMNjc4ODc0MzcxODkyIgymmekWTH8isbb1RYkqngUcR2u2%2BuAEs9%2BCec2A%2FKU%2FUl1TmYtIVtbAOkMNgTgGfgIBOpZmR99T8gShW2zeAbS2m98g%2BewjSRPvLbKa3rx8ujZMyM3r1t91XfVUS9IkBYaDzgkzVft3rHS2Vi7tW%2Fmsg6LsbvL0d%2F0lDvExWoQqECjjBrO%2F2S2jn7NGOV8rJc51KNpUMEzTxVJNV4lS4WDanPwevuwica04lJSZOV1oWZ4TMWnfAGNVZeZtKgErXSJ0%2F3s7YQtLTn1obWEh%2FPjah2tPPWbV1Mfz9uNy50RqPoF2ZLcLBCc3VnyGjjnJUlQeFUe0jbL%2FSKvAUPSrGKojn1eaqs7jIfKLiq8kXctl%2FZl0dNE5fuARMKfmLAWBd5JEr6rSj5e4%2FbyXTeLsXAru8Ei6b3AXj8qskkX%2Fla%2BCv1a2bwttIAj15Qt16rsNJLPAqQfKqyhmwGiMp%2FnSFzBrrYo419TERVRv5MmqPqbqty3v255j%2F4bsEoHgWURWUMC15GPhQzJTUeonuMsCuoB3%2BDWWNFPhumcH2gSFEp3NedgWBhC%2FFNrht6xu2wBmGrhR54nPfAPlogFmkaoLY1Jf20uiJrLgTLQs3YNMOyvhFzLlZZgdpXz63ovjK6VS2w9NAnunMTdJmuVh0VxdQYjqB7e6UNo3QAQtRJlGU7oTFsJ1kpv60RQd908upKcyi9mTg7Zpa%2FpI%2FKJsn3cgPY%2BiIRu6DfWiZoxPum0myAIB4a8S2oz%2F%2FYGNl5WbQXelNBXtP3%2BjFZ9u5WJg5UKeIZPTKByBpctoDIvRvbjxfrFVbpIzbU%2B2%2Bx1MHkeKTaoZbqmwFUi9lF3zN7fXdlwhPvT1obJx6A%2F5oOY730quwU9iqoDvWWokrY8U4vaOPUua%2F9KjiUD31dh0XYXjjlORMIijztkGOqEB35BpW%2Btq4cRDAOpF%2BYb1merD58CGVX%2BnA0B3uGjU4d9vxIbP2epnyIpNA1XXW0BhjAN99VDr0HjPjSXPPmw2UbTArUl1WodepavqR%2Fsl%2Bjeg%2B8morzB8fSObSurWawvvrmf1QK2vX14GzaQeFuSBdgxGNXCoaHlx1SceuVLANv6f4zbJUBJK4ZE1LkKVcYbIEQVzHZImU9Z%2FwqIj3UMwzYI%3D&Expires=1798546083"
+    },
+    {
+      "id": "sk_npc_33d83ccff33a4423afaadea4e946979a",
+      "name": "GBVGR - Construction Worker Ghost",
+      "category": "character",
+      "source": "sketchfab",
+      "uid": "33d83ccff33a4423afaadea4e946979a",
+      "fallbackUids": [
+        "25347fad949c425e8408c70d9fe90f3c",
+        "14cb64770751479094e2ca07fb5e4793",
+        "f411805b9510483fa5e6f28bd075a592",
+        "2910e062ee1145b6b3b301436c0bc868",
+        "f311d3f05bd54dfdb9fbebe632669b13"
+      ],
+      "targetResPath": "res://assets/models/characters/npc_worker_2.glb",
+      "viewerUrl": "https://sketchfab.com/3d-models/none-33d83ccff33a4423afaadea4e946979a",
+      "downloadUrl": "https://sketchfab-prod-media.s3.amazonaws.com/archives/33d83ccff33a4423afaadea4e946979a/glb/f052b3b015804fac81b8ac83682f113d/gbvgr_-_construction_worker_ghost.glb?AWSAccessKeyId=ASIAZ4EAQ242IQ247TGM&Signature=FJGhR95eR13vg4DfQypC6Lt%2FPKM%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEAsaCWV1LXdlc3QtMSJGMEQCIG6Nr1nDVwm603AQd0Mp%2FjF55Q4nmpEP0Fo6tx7Vv0E5AiAnyiFJrw0KsoSGOvmnhVLUgy4emk53d2zNeo0YO1MWXSrKBQjU%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F8BEAAaDDY3ODg3NDM3MTg5MiIM9y2LbBiHJ1Mh0qnNKp4FU91T17N2nk4kNVKRLUUOl4AcqHPPxk0bZSlWmGI21aKedqsZdZWkntGWQc0%2BpzDpnYR8X95LuHwaJ5q2D%2F6Fm1CGVOLPBzgE%2BzCc%2FeXTS84j%2BEee%2BidAhv35eix7xaP0xL3YjRj0ggO1yT8LAk9iN2ACa%2FJKzWNiXe6mTOo2klOPCIh6Xjo%2Bfmm%2BBZoLCy%2BOtFnVI8ZLLjuBvl2JYZ%2B0LTsdmjluXmRnVSlpIaYWkQzYyeqZj%2FLSyKJXR4%2BLbQNmZ7CGQz7LrdiKZSVek%2F8wJTwtDLfCCxhbQX1pgbveR%2B755VWyoCeENmmCCbGny0D7Hu1FNeMxnn27qeCtAEXwcdqAiy4TLKI%2F2M76G%2FLqxLVngJl2dWWzHNTFNbH6MS%2BHIOmJhbNZfqEwko6QEHiRPUih6ofnca%2Fxhlao13zGE0mJMtCb%2FSPIEpwZFxmgWNjZFGlZ476gE8cFLmUQ9QD0k0j1i5%2BK9skdHoayIHeTJnGPwTI42h1oVdx7Cteeces%2BtFyklBRoOtJNYDb4WdpX%2FdBFWK5TI1ptlDW24PhaFlIgtzjgnpzwzyiH9EguxjSTuyMSklvV3SVHzDPqt3hoFIaj30irX%2FGKFrzMlDGt2%2BmGo3krG%2Ft%2F4VwT%2FpX7Xdk%2Bbfj6%2FyDodbagqK9dUjyQWOAa4oBLb1JnX6lrw0ULyu2KxwQRU3a11U5GDrW%2FMW4HXa2KXmG%2BPuJ%2BwUWfGLL3gZXXMkjp1s2ZIfMhDNGRFLWFaJ16Gb6ZdrjtpFROzNKoRelowslhSslkuFVeLy1NwWUVc1CBFzt5QTsIUfQ6dixXRCTjjsAx2WXMb4zfItI%2FnxOAdrD3JpG41Vq7puQiIOs8B7kg%2BsD%2BEzEeatYZpTZphEJV11zTEwQgxb3G%2BzC7qc7ZBjqjAWyEXpjqRA%2F0HAXGP900%2Bt3c93hO%2Fv8XegPNts4nMLZ71pAvbeflG%2F142xPRgN2VoK64zpC2cX5kB4mHn4WGG0iDU2hNlsdrbzs0%2B2cN1hYoISruTe1ssCwjFGeFkrD%2BG044qsAIP%2B9YWURHM%2B%2BWrpcwfhtbo6i5nsmTOLVRrFgLZQCBNtiwysJRYeVxZlWkcthGexCAwXYrT9aO8Mu9jJOy2WE%3D&Expires=1798546083"
+    },
+    {
+      "id": "sk_npc_0f87f4c0885346ad8f99ba5ccafd153e",
+      "name": "Arab Man -RIGGED-",
+      "category": "character",
+      "source": "sketchfab",
+      "uid": "0f87f4c0885346ad8f99ba5ccafd153e",
+      "fallbackUids": [
+        "4351f8dd5b894d2592aaf66df2b40870",
+        "5d5b333b55cb423d8571b26343fdf6dd"
+      ],
+      "targetResPath": "res://assets/models/characters/npc_civilian_m2_3.glb",
+      "viewerUrl": "https://sketchfab.com/3d-models/none-0f87f4c0885346ad8f99ba5ccafd153e",
+      "downloadUrl": "https://sketchfab-prod-media.s3.amazonaws.com/archives/0f87f4c0885346ad8f99ba5ccafd153e/glb/dc21057359354ed59acf92c6d1d29c27/arab_man_-rigged-.glb?AWSAccessKeyId=ASIAZ4EAQ242EQ7INEDH&Signature=ZlB1QIwTmNYFPuNpxd6m%2B4icp50%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEAsaCWV1LXdlc3QtMSJHMEUCIFZnZfwpWdP%2FqwVcgfHB3Lbls5vTWgRjM1gM3h9pnfilAiEAkf32glgvQzmyV5rFRhmSxrzbtH9HzOSHOtjY%2Fz4Uv5oqygUI1P%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Nzg4NzQzNzE4OTIiDObl%2F7G5M%2FEWi2RHmSqeBQVlXPbukoMBojLmaxk3GdC3XwhmqcbzhIK9AbLZbtWdJ3UwLRBY3N%2BO7UUqMAmVO%2B7rSrnbOhgKuFeTDe1bhAy7%2B%2FADUjXtCpa%2ByHx2lGw3EzLoc0X68Jd7DWsVAvuTGLsX9ZhuREusxzrAA4qdpMHatbky%2FYEPhgNaUzRK4Suw7aqL%2BgN5xJeApwLsXvto%2FXiKYQU0TIATA3bM72oOT7ikjWdoJSZC5wjCOV4zMxbo1RlR3Ru3FLVZQVKUNVR6BC%2F0TQvciYC1IJ8j0y2Yf3CwDiLDwqh61HunCKJzKV1O9%2FGAPrbtOjgeMlzwLP3QqdJcJH%2BAf5WwS10ezaApweroLbbRQWTJKJxY4epkjFU2iL%2BDMqPKJUVHKHdMV7ZkJWV%2BZQXDVWbrwUZUYo3BsnQKNh%2FFeJiwYm7vgRxSEelhZcFbDVLLvjeWcWhBGiCGZOuQ2dVAgmunLwfBo3JLxVSx%2BHB6BM0vdLQEoGVw3%2B7qkG9IWSBooNvPzhKeZ9hB2lisztzFLwkZCKA3gXpHZLWMs%2BooWEcUP%2BBfwrkqovHmDUXG7G4N%2FcdvQqiWatHfF2mwPU41N%2BNCn3qq8Mg9wtZ2nbS3KjPNB%2F8BQdWkCU2zOVMzYB6cwPf4S6iAWbqRb4TiwH4u1gWfnxosTK2UFIb7O37vP6rLawSZ%2BHizsnORpbMho7Ldx8jYzRdZf9elASrqfVK8PgNMszaRc%2Br4TRsT%2FmuTQDkZ5QApN5w65W%2FoP8EmBlhjGpA%2FIBhLH47n4KbT4eG8C2DmOqJ%2BCHCeMeD284KXpvQ%2BMC%2BKcDWa3oPykKqcgcqvIQUSfGPB%2F7MutzvJhFZCYk0T5IBzDrrhczYgEjMe9I80xmS6PN6bx5%2Fs14FEQBDpJdbXVvM%2BtIMwiKrO2QY6ogG%2FspTBDcbgNZsrbQTSfeAlSS5W0j9%2FAV%2BhMOiut%2BEIZGBmxcBmLEFhWA09W0xkJkCJQxhDKqnpqlN6S1D44MyQ4r7vJJv2md8cUZ7QZEYhUyh5rLzB2ddKNrwBUwX4kYlJYnsAdwnXRRqGoBJCnaBG7QMI371ZYAIlFPTwng%2FTZYm2LceQVP1fE2a8a9GaR6ImVYFfyuGj7stbdZ4Tvk4qqb4%3D&Expires=1798546083"
+    },
+    {
+      "id": "sk_npc_dc448c3be0e74f96a55fb475a13433cf",
+      "name": "Sophia Animated 003 - Animated 3D Woman",
+      "category": "character",
+      "source": "sketchfab",
+      "uid": "dc448c3be0e74f96a55fb475a13433cf",
+      "fallbackUids": [
+        "fbcb44dd96b9431a9debb5ac2dfb13b9",
+        "6bdc7ad99b65409cae25cebacebc18ec",
+        "4b58e590e9fc422dbbf176c1848dc898",
+        "b88d76d0625744328ce38023cb0f4dbf",
+        "7ec058ee24ac404da399c59a37b765d5",
+        "450c4d7006f1413caa82260edad9a057",
+        "8290d9dbb229407592e4a0209d4a3e12",
+        "019bb9695162464886824f050792a4e5"
+      ],
+      "targetResPath": "res://assets/models/characters/npc_civilian_f1_4.glb",
+      "viewerUrl": "https://sketchfab.com/3d-models/none-dc448c3be0e74f96a55fb475a13433cf",
+      "downloadUrl": "https://sketchfab-prod-media.s3.amazonaws.com/archives/dc448c3be0e74f96a55fb475a13433cf/glb/8d44ce9e8deb4bbc9b58002084c76fa4/sophia_animated_003_-_animated_3d_woman.glb?AWSAccessKeyId=ASIAZ4EAQ242LQ2ZVF2E&Signature=i4WRpe2Jpv13lF3p8FlK08b%2FEq0%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEAwaCWV1LXdlc3QtMSJHMEUCIQDWRxCZqf2cWfUvdSKGqW6KLfA2uNmZmfOJ6y4EycQbvAIgWsNw4%2FuQxaR%2BvgZM2Z04Chi2AYyAVBhg5uut01vsNYgqyQUI1P%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Nzg4NzQzNzE4OTIiDKdIMUrXd7UwOumTuCqdBdOSoq39KFPSsQMuN6zod%2F9ri86EAEN%2BrU%2FX2vwwTSVvVTl2B46jgusc7GUcBL%2BHj6vsOWxDBktcy4oUAFyO6mSte0%2ByoNf6oKblITI7CVO2N8PERAtu7y4URxTVJxm%2Bi%2Fr4IIBtSxN5KobGEETZwrrglXbFgDunnmy9wxxJDE8RXR6ubob%2FhvqyXmK37%2FA9SrVqMXYSQE0m%2BeoZFEi7N6vrRyt81NgTYi%2B2wTam2mDq2rD3U32QKMc5Mhgd%2Fo4IVo1GJLbcqbWX03RjFM6rvKbxCuNB%2FJup3og71Q8i3BJZtYJVpgqmQb10bXhGcTY%2FnhgKkjcBJaWFfDnGNWgfEltdG7s7pPsLCE8HsksnoHATNiLQaSf078Z7X5%2FRpzCeYdYnmRcmp%2B99juCE6k46omL7l%2Bug9l2UJqu5tCavxsJdAX8XJlTUAlUvnjX2aGmHwQz9q%2F1rLuL75pZJSkkakOTPAaERYQL4Lc7sneC6W%2FcOMy0XPfVFWwWvanG3UABxZHWwKJ8bKpmcNH2tMjultgsScZ3lDmWHMcjg4eSkYq14Gw88mvGdAidO7N6f7FuVj9Kb3NonDwF43d515SN%2Fl3rKgfn3q8zSvsrT7Y7HNczqoVoNS%2FrCHixAUW4%2F3zcOTsAMZp1phCm0UHBzKJww82Xl19zGz9Kj8VD3m458k7ECa4dAvjeBquV0uQZusWUcRKatkck5Ht3Rgu1ng%2FG7fdU%2FtF%2BlLLxzgVsaa1Sk3A59IXq1oNl2yecy7jGBJmxENUk25Xmq5A6RUU%2FhGWwDivWW0vfQJLRTzb8p3z2fNQEWSTOedJuzhorAiNaYp8rUB4iSlfuJH0W2IWhS%2Fo2vS69qzs5v3sd52L0Zwl3qDokMdFjvJmKnfaICXP%2B2KDDgq87ZBjqiATxkai0T6uITjFToLJzMb3tiIbdqzEUB6g00nS%2F1BVt%2FI1bnHUf2Fo%2BhWQQK1YbXblyaDb8pHowQ80p6YNbXqIg%2FKUTLVcF7aAJkjYWxwREHQKuQQ5VlTcDoXN7VlpuB05%2FEdR2BfJIxTLWEw3SaLG4zZBDBH4yR%2BW8EwLgh%2FUM3fwKVNKTy660kpK59iWmh787my6m6bhXxUGAh5%2BjCKdhQ8w%3D%3D&Expires=1798546084"
+    },
+    {
+      "id": "sk_npc_304bad7d4e9b4addacb68c83e1a322cb",
+      "name": "Casual Man -RIGGED-",
+      "category": "character",
+      "source": "sketchfab",
+      "uid": "304bad7d4e9b4addacb68c83e1a322cb",
+      "fallbackUids": [
+        "143a2b1ea5eb4385ae90a73657aca3bc",
+        "e65e0fef4e0743868c8d5bff36d61116",
+        "edec2c2e1fd74742ad0288a93301f4a1",
+        "5f8c81ad1a09406e8896e396f39ef105",
+        "80e8c3ff182240518f5b9dd34bc541bc"
+      ],
+      "targetResPath": "res://assets/models/characters/npc_civilian_m1_5.glb",
+      "viewerUrl": "https://sketchfab.com/3d-models/none-304bad7d4e9b4addacb68c83e1a322cb",
+      "downloadUrl": "https://sketchfab-prod-media.s3.amazonaws.com/archives/304bad7d4e9b4addacb68c83e1a322cb/glb/8c574d52891940e4bd5b4158f32d0958/casual_man_-rigged-.glb?AWSAccessKeyId=ASIAZ4EAQ242HAVPUQVX&Signature=Zh%2BHJdBS7kGRlCa1iVOv%2FcPMtKo%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEAsaCWV1LXdlc3QtMSJHMEUCIQD2h2%2BNBKCLfFPpF%2FTERhJs9HR5rnyRqg0VuhUIDjBfCwIgN6wc5Bj4uLGrQFblFNwV9xwyffB%2FkcN28RJc6jOV5PoqygUI0%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Nzg4NzQzNzE4OTIiDPWYZ4ejNKH%2BQeW6ryqeBV6YypkbZEBPyBc1FSA%2FH1ShoOvFhBnHDGg5i9pYhNvKZ9VzfxqZJawrf3D16gTUH7A%2B9zwHsyGwCD7B2veW6%2BiAo0ILmEtEFm6yYbufUkZthPm3Qu6FOhdRh1dTkcixOlZ3jnM2BEm6kw%2BTK1%2FGcEfajIMx9%2FHQhVVxW0OmbUfGDUyrr4c%2FRjL%2FB0zNt4ksZCYUOVBKdrCPmakZyKdiSwxSZwhfK1UU0gb%2Fmgt3MXfHdI9Ozz58Siu0ZJ%2BFTWODQx9%2FmuGIDlj3PHZCUuRvKcnfb9Mi28%2BEaSn7m9WntVbQeqpxi%2BASnOv7XMoeU0Qx7zZbApaqbfWCQG6hPhrlxoBY7Em5JHWRIDKcrckGfJigdPzwH%2B9GLSA%2FtG9QIldxceNM6aKSuZXxEOOJRHzZPe30fNqsqGtMa4ipY8w%2Fh%2FrA4E%2Fs9gCC1JC79r9URN2up1pAf9UQetW3o40f5Udu4z8Z%2FKo1ltqrvCk4656V0wDRkdsxSgNeA6CwP2VTWsC73K8SQZ618R%2FEQVn23msDk8a7bhvdGVmHzwdBVXxYvPf2bGLV3y8RCbvu1hdBqpPPuJ%2FQEZFp1W%2FVHEGex38Rhk7ka0Kh4GIvDwC5xy65yO1LXpIqk4WgL3pR2tdFlg9gVft1aN98nf7X2%2Bs2JpuUqbnhA%2FmNoS%2B5koMaH%2Flo2ULAUnpzC7LJQk8a%2BlxvUdKEONP2Yv8UL%2BtFDblLh3Cf3z80iNvTgvvKP0TzC2fz4G3Xn5FWqusBSjae83YYA7hQOkTFJ9yMxyv3L2DzX3%2BtdIZpw3dcqT%2FNLwP63kPS%2Fe22WV36qsNeIfrdsAk3oOvgC%2BetQhiVHibOnIiZYd97%2BQIZEAlQvoHwzqS9EKHjcWvamdsFFoXkJ8Z2HZ6f2qEwxKLO2QY6ogHLI4hLrIfiWiip223%2BQ2v%2FlcETBIO7nz47kJA4rSAf5IcC76ICTAEQnK2SqfWv8c7jUOp9XNw1fc9wIFkIII1pD25M7QTmsaFo0BMvACaRAo60pSoM7T7Cp6BNpBINC7ZnS3N750WR0j7CZid8yOhq6XtCF0slnNPD%2F3gGufJKLxJ9N01oKYWiIdvhvWZ2bNfKZkOFvr05R8qw3vTvYPM7GeM%3D&Expires=1798546084"
+    },
+    {
+      "id": "sk_npc_e4f9e18ac0e34312a2e26cb1fd180fe4",
+      "name": "Female Police Officer fully rigged 3d character",
+      "category": "character",
+      "source": "sketchfab",
+      "uid": "e4f9e18ac0e34312a2e26cb1fd180fe4",
+      "fallbackUids": [
+        "531305964f9a4236947c9be398be10d0",
+        "fc184f28355c436397c46639f40ee5eb",
+        "34958716dcca44fc98a90fe8544f6edb",
+        "5576b8cbd33343f998c8b86d8bcfda48",
+        "f6923917c8014578b1c1cb2b4c249268",
+        "5d812244f02c402ba7d0747338d2183e",
+        "919b7a46b7aa4f48a6f017ef266432e4",
+        "81d98feb6e36492a89dd839c80229c50"
+      ],
+      "targetResPath": "res://assets/models/characters/npc_police_6.glb",
+      "viewerUrl": "https://sketchfab.com/3d-models/none-e4f9e18ac0e34312a2e26cb1fd180fe4",
+      "downloadUrl": "https://sketchfab-prod-media.s3.amazonaws.com/archives/e4f9e18ac0e34312a2e26cb1fd180fe4/glb/b515fbfef3904180b88e3629373efd44/female_police_officer_fully_rigged_3d_character.glb?AWSAccessKeyId=ASIAZ4EAQ242EPX7RRC6&Signature=299IcYcnK1QbbtOqanWESSmRQUs%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEAsaCWV1LXdlc3QtMSJGMEQCIFLE7Z1X5AgU5a5pOLYw29mJDkrFR91mt1gT8EUwS5B%2BAiA5hhcpRD2ZAQ%2BPT2VK1yJPqBADA%2B36nsecdYGbltFSKSrKBQjU%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F8BEAAaDDY3ODg3NDM3MTg5MiIMu0grdKtoNcpGCqvNKp4FsbgdhwXYtPcMg9V%2F1pU5DxCCaHmvs7eptccyTmfxrIaDF%2Bu1M%2B%2F689XfFtCmfIxE3vGpHUgErUhH35Qqg85s1pdZT3e%2B4Z5YRDwh88pHDmAMr%2FW%2FzX2twGSjmUSQdDA5Xo3YjcemWv6eqbbD%2B7wzwCn9qdiyJ%2BNKrNgnMvfj8uC9QLd5KuPHmc28ullN0GGvB7aX2V%2FsCGFT56CKpbxL5cc2VAXcfw%2Bvt%2B542HBSYg360Ll0m1QO8A9S5j7wMkxliUgq%2FUdPMlWpui4eJVBsHBEzHwQAyEVcN9Pp7Gw2VYlZHiz7vPsyKe3aAkJkx2jqxkr7PkQ9taiyEFtuSlkM42BNXGHG35UuXVpxhrLtt6agEAJGqxdk7lAqOuhn5eHD1rRoFZvc4UJzWf1tE6C%2F3BtHfOq26L0ctrcovP4D81XYup2ZPGM4akoQ8fgIB6g8yurJPFOdW20NEVBjWQFEtyieVbTfnBFA8CohWLOt0R7dGwUXhEF2m8dSdXx3yMFIJEFVDj8wo9YQnHTmEF8y%2FAtaEnQVrJ1%2FcRw9xg5WO0RY5ZmQXA67VphLJynfbusmzB3CTBPr%2F7TK2%2FDXFTQGkb5mMC7f01QZAKqZ7MmF1Q7hRcytD%2BhraT72xsmKzaKeIqzXOPlVMxr8ltt2QiYjlpgV6K9Lqng7B6h%2BoYJeMjxjvSKc4lOT64HqMZaV9iH%2BWOf4LL82tY0k6qpPMnqJOWedm2oVFegw5MZ%2B3PrKqnqCVK0G3V%2FACasRhQ17iKcW4%2Bz0gn3Q%2F%2FArzP8eTIvM2kAnrdOdv9qRArX6KfEjmydWubqD%2BputHHvw%2FFFJ7vfWPNk%2BxZZYgKwoj31ShuN08kIBpWPW5RCTeij%2B0FGqUSx2wI6EviThJJdGcxuecjDoqM7ZBjqjAbcpX93Y1YTJqNTM1uJciLm4Ze7vVmmpVvEYEjCjKM0g7XJdfD9zg4B1UssGJqbv7RS22Kp9p%2FstYOtptA6KR36gkRfHty%2F%2BidTgjvELsk6TJyydoaQ%2BQroBJfghWesviJZLmDLSQ4ct4zL7t2939%2FQa6jVFq8AhvahfZN6Gfn4zgkwAFKu47thXQZJ06s3HTgcyVHS86du0lBIdiHKn%2FvO%2Bl6Q%3D&Expires=1798546084"
+    },
+    {
+      "id": "sk_npc_b5c6d3ba98f344c09f56ffd7d0403888",
+      "name": "Animated Red Sports Car with Driver Loop",
+      "category": "character",
+      "source": "sketchfab",
+      "uid": "b5c6d3ba98f344c09f56ffd7d0403888",
+      "fallbackUids": [
+        "6bd9636ef9b948f1b6f55cd70022e755",
+        "6b9a1994b2dd445c8248270c81eead6b",
+        "7c5da195bf6a4323a37390b299efba0c",
+        "ad6934741baf425abc0f3365f1068c3e",
+        "17d7242d6ebc4bb382a320ef71e42071",
+        "6d6fa32d83b74d629a3a04f4fae3c293"
+      ],
+      "targetResPath": "res://assets/models/characters/npc_driver_7.glb",
+      "viewerUrl": "https://sketchfab.com/3d-models/none-b5c6d3ba98f344c09f56ffd7d0403888",
+      "downloadUrl": "https://sketchfab-prod-media.s3.amazonaws.com/archives/b5c6d3ba98f344c09f56ffd7d0403888/glb/a64375a44b06463f96e01f0273ae8117/animated_red_sports_car_with_driver_loop.glb?AWSAccessKeyId=ASIAZ4EAQ242HY7XMIMP&Signature=1Fcv8m%2FktDwgykzrvrjCW5OhhAc%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEAsaCWV1LXdlc3QtMSJGMEQCIETe9IccHjlFw58MqmHTAFuS1yiSSxokRLRROgiA6TOzAiAqlBTewauGBjlxuz%2FXHFeUSTbNuvMA5J7D1DubwF8IRyrKBQjT%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F8BEAAaDDY3ODg3NDM3MTg5MiIMB3nqffwLYovBGPkMKp4FeT3y3EE5E%2FTKDfxlOhNBxdlDnimvzwVh9bWu0m%2BJ20TnxCz1IHJsg6JbYakrECrhU1LlCxNzdtX5R7%2F8bgfu%2FqKF2cCiE4B5FxDF7xJtH%2BqDSnmLjkTwb6l3azZR%2BRWGWS27%2FvcCgDGK5lAA%2FZtGb9es4KpWUVNksBcrZ6wpcg2PdrBXosXitVu9X1dwvznZqRjHT4i%2F0ZlbLwcOTg9MxzfYG4Z5JY6kvnY13yDa66q80WGRishzOXfAu2m%2FolpStOK441r32wUbAlYLGFczwgDBbiEEK1t7PaiP75B2K3%2BLz2u6jCkOUvoPt%2F0%2BZiHgogE1EYjVQvixbBeupiXAFv0aUiJljYLhnWkU9J3enCXvKJ0EjOGzwa9Pkk0S1g1Vhg1ziovAvcozIi7VdnYCDvlusq7IZunu49Iqf3asIVCmiTn1qLol%2Bv3vedoz7Toxs5YAHjNFJyizOgz7UjXF1N3TmcT1DUrLJaot%2F%2BzG18%2FukEK4AvThNens0eMYatEI8bPC1gCZurl%2F%2BXwKegEcRm70SYhHUH1U4FVkc9Z3fzqldHQ%2BoYkX926NlTIG2rzS6XV%2FOhaguJbKr%2F9D1bRSKVRyRxVZBz7Yk0QpQVQcD2XG1Zu3PTNloiiAPSlyIjpKHA7wbPuBcrams6JsaCjrNmDV9VBGzQCp%2Fchi6SQ2xLsVxcURfBQIYLyu0Q6Yp7mycZ2AcN25QEmOt14%2FxBb29fnP8zagu6BLlKyxuvrk1xzenhIU28gD8%2B9bnSHSf%2F9GgrVZ6W%2FcsFc9UxOu1%2F92UcXzrYTxibGMCpbhEkiR5DelZ9ej%2FzBNOBzvnMFx2VzfExOJqdZ1LyheEUmQahMxxzyxUmAZecWz%2BX3TJ9jCuHQNyQJej98jIIojouSqPTC2nM7ZBjqjAXQwqt1PjDePKcPYcVLw2%2BW75UZ8M7XNpzMnoOPZ4TN34DR%2FiEhBGfx1xNETuAjrGmAUNen1PEQzx9ElWFyLnn4g9iopwEtIa8yV6kjMKvP6ajiWzLLIa0%2BPP9LFSRXhCr5kheOlZkjs6jek5A38TP6Xnr2WeLGgiyvrVYbqx5LZgR8XAo3Kx9RzAG1HAR332Syl9MlxEdFS6mOy%2B5CYmxWYnS8%3D&Expires=1798546085"
+    },
+    {
+      "id": "sk_npc_8933d61fcb1e46f3aead661227bb4fed",
+      "name": "Businessman (Rigged)",
+      "category": "character",
+      "source": "sketchfab",
+      "uid": "8933d61fcb1e46f3aead661227bb4fed",
+      "fallbackUids": [
+        "9e20ab49ceb147b2a1e867187258c370",
+        "4ab4d0a4148f46d88dc0969ad2acf36e",
+        "cf7b9b312db4400c9d99ed40739b411a",
+        "36cdca741be64b8e97dd19a3a47a6a20",
+        "97275cfeda5e47e7aba092ba21bdc0ae"
+      ],
+      "targetResPath": "res://assets/models/characters/npc_merchant_8.glb",
+      "viewerUrl": "https://sketchfab.com/3d-models/none-8933d61fcb1e46f3aead661227bb4fed",
+      "downloadUrl": "https://sketchfab-prod-media.s3.amazonaws.com/archives/8933d61fcb1e46f3aead661227bb4fed/glb/bf004b5500ac498b82edb795f0b48a8f/businessman_rigged.glb?AWSAccessKeyId=ASIAZ4EAQ242EPCN55YF&Signature=YodVdNvfWMNlOtrflsu1KI8VNpw%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEAsaCWV1LXdlc3QtMSJHMEUCIBlpBSMH8c7L9f%2FYuOhH4rd%2FlPcSy6%2BOcWyU5RknGu3OAiEA5QhmE4IsgO78Dwbuxxpmf%2BLqgzgFHywzyNtIrN3911AqyQUI0%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Nzg4NzQzNzE4OTIiDBRB6jTpjNsY75L51CqdBTrMq%2BJtrJcXicZZrRvGfaCFat7kzlZ3J88ky4iASRVO%2FQgDJj6le2MxtEMXs7si0NcXWF7F6ncF4A2Y%2BchNvS0XHtuLkPrNi00NEpRWZTTWbZXg0mTmJ5GO3SmcTRvde%2Fjn2bLqFbNnHTrnR4ChHaY65dOorrb%2BDliBRbJ%2F6xTGdVki6mnH7UloA1WtVCPPILe1rkVo3zW%2BCkb4mrhOK6E0eUiP9fjk8EULVHYsj6qrMlIAJle5O5LAcgxs%2BLmRWT%2BlAZLTjlVmwACubcPcBdif9vDqlL73OMZeITE1jBLtfcfRDSps7jARD4R25NzrIQe3grt1e1OSL9RTAqHaKIwOCVtiJMOGcxnHP6Bkkdf5iXor874AQqSxaRxueAQ3namDJhl%2BnoIruhBSkTSf5GMd7TY2XCiTBxgTUX1WLkpWOVu1uef%2FSV%2BLdh%2B5wZ2SgnAIsPzUmTPpvo7AgkLtR8U0LjdfAcYS1VtreeuwRjvhJoGpeWaLmzSYr%2FATxBDDPqfBLHXN3iP%2F2MeqL5JegfDjcRHEC9VkRTO3EKJJCYCgu4dpjJ2S9xRbV%2Fotr8QG8yI8M4VAXHV%2BQYrAQ5ikyniJTpKQWfahsFAnlA0eeQ5eqzhEcgk0GwcFxH64EXUB0sZLq0gehswc74oP8xcZUNeZ1v8Cr9yCs55o8ZVMKh5TSMkgrfYAhA7%2F0PyhYDy7gSEfJJRBSFNudmAPXXbQmzq5Aj3FCSqKSMqIsPF3L8kxjM5M3uCY4rIgbqG7qQSBcYiF%2BoPiM1iQbWTzmvex7krBdgVPhpg9g%2F9Ks4dMFAghuc3bOAIK3Q3GY7MZTuTx1Vj1M9Pe7qkTEKjWo0VJNeGJbpoAPpjlMyqCXqsftRWW6iDcliPQGMKaZ77XoDDhoM7ZBjqiAejbskTWNi4i6S2Go%2FmP%2BRAoV1oJM1M9Y9JF%2FlRGnIqVgzvn4EBd4%2Fjg0odE5rwgdpAGom9nNl0z%2FJU5zPDFeera9iiSvq8ApzQPKphDCLHpfeAUcR%2B0iRSYyGUWvk8yCPj7MBb7LAIdWov%2BLVbQb4%2Bt0lI24MXyWb98Gzsp3rhVqgZYn7XFUxF0AGCTl3GLZhLmAoEff0frZW47FbGvIppPQQ%3D%3D&Expires=1798546085"
+    },
+    {
+      "id": "sk_npc_d1c1e02a06aa40978d9e9d27ba0c6157",
+      "name": "Apocalypse: Geared Survivor [Female]",
+      "category": "character",
+      "source": "sketchfab",
+      "uid": "d1c1e02a06aa40978d9e9d27ba0c6157",
+      "fallbackUids": [
+        "9e82fabf26194896b5ad4a364d864eab",
+        "43a561e941704eefb1ab0614be4f0049",
+        "f6923917c8014578b1c1cb2b4c249268",
+        "732d2eec5a0c456bafedd08af35134c3",
+        "7a7ed988d149408ebe198c21f8040939",
+        "a49af6fe14fb46dba2a1ec8ec76cf350",
+        "110daf3d1884412989e41dc95866c579",
+        "17679fa31a184a6699d3c19a3e93ae24",
+        "34958716dcca44fc98a90fe8544f6edb"
+      ],
+      "targetResPath": "res://assets/models/characters/npc_soldier_9.glb",
+      "viewerUrl": "https://sketchfab.com/3d-models/none-d1c1e02a06aa40978d9e9d27ba0c6157",
+      "downloadUrl": "https://sketchfab-prod-media.s3.amazonaws.com/archives/d1c1e02a06aa40978d9e9d27ba0c6157/glb/c3f292407ca047b5b00d9590bed90057/apocalypse_geared_survivor_female.glb?AWSAccessKeyId=ASIAZ4EAQ242ISDCHB6C&Signature=05q4XszhNyeyGbunYz0lJSoj7po%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEAsaCWV1LXdlc3QtMSJHMEUCIQDLE2ZU7Y3BQwiWsfXR0Dh5%2FsvmiZ2P%2BI9y9Vk8%2BSdkSwIgDfMmRaLx8AQw0%2FPLoofcEFcq8HiCWeVFL%2BILw5Dcia8qygUI1P%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Nzg4NzQzNzE4OTIiDCM0BuuUCq8QB5cZ6iqeBSLLXsvvoxbz13As%2F7OjfNvjEClXwXabWMq4n%2BT2A4sCKYbihg5rGfw7lULCRQsAaeB90t3ZGs9CcEMpjyq6sbTikSx3TTJj%2B2KJcNXTOaGeRlKgJATYW%2FuO8G0tcrlZ03UyhRmz9nw2imsjO2jqU0WTabDUTB%2BJa39Yc%2FIWSOWsROMrMxsYDmlEKb8UO2LRxoRhn%2Fo1NV547B3NdjHHVICyWcRLy3TZdir35o223ekgCSbUWXcJ83GYgjStmrKu8kjndD3kinWma5mIVctI3Dxgkwxiw3%2BYtcw8wlmFpPWPCEU15O13H0wM5HVouvO3gZmulA%2Fqg6JVDMeo02e7SU8mcVK8ETlDJw4J7NH81YOMlp63HmRfXOQdqDFo8QVD6jTpXbPKRiTeMoL3Clre9VDsngGV6Bt95nhBIheIQIXJR53j0%2B%2BUlX68gnLs2gaR32ugi0mjdSTHpMDTvdoUD1%2BaiBK90sCsY6nRrK8pVcsZS%2FMVDiq0n3oLq2xbAKo4s18dFYb%2Fw97xuBcvMMCPCOI796X%2Bvv36HTzAey18cg7UuP4%2FgpQSyHcBGaX0r3%2FgPIcfDzsdzDAmwul0ShCJ6HoF43OsI%2B6%2FERJ18CMI7uo92csq5Nybiayf9oW%2Fnw8JabOzZoDSwQtokPdpkWoiTC1JIi8VfDnCGxCYxPsLAa7BOHfZUsHtsFepBG3lsvGmFKOTGjRZ7pgBIYkdOFLn9iSr7RBBB7BtlGNLfOPEe7CBokqM4dtmRqwDylctPmRw9pMRzaNJPhL1f7MLsFDjdC6n3jgC%2BWFx0X1odoTCmQPCPrz0Z8nd99b60puk1hhVxGYExjhN0ZmjZfz0MjjDraiOZX%2FdLJ4eufrXgMe8Ch32kj11w5mSqx5RFtIuaK8wiqDO2QY6ogHdTVDx0bNpfB4xQEEk%2FyDcjVAHog%2FLC0eCUu7VcOvwc0Yq8w1B7UXMKmKP6KxG6H8dXYxg1LbmPC67SyrzPZwiAxBqt%2Bkp5vFh1kBoS7OG4poYcRvmd1%2Fj4fJ5BrBEaCl5gGI%2B6y21265Wyua4NtC745j0M7hU15wsPOKoA97B5NspRo8fdsemwsuajPGiCrbDwegc1bPRyNPSdtqCEU%2FBw%2BI%3D&Expires=1798546085"
+    },
+    {
+      "id": "sk_npc_e77a26778dc14b3c8f4838fe6a827dc3",
+      "name": "Just man",
+      "category": "character",
+      "source": "sketchfab",
+      "uid": "e77a26778dc14b3c8f4838fe6a827dc3",
+      "fallbackUids": [],
+      "targetResPath": "res://assets/models/characters/npc_pedestrian_10.glb",
+      "viewerUrl": "https://sketchfab.com/3d-models/none-e77a26778dc14b3c8f4838fe6a827dc3"
+    },
+    {
+      "id": "sk_npc_32b1a2978e0b457ebf6245337e0b703d",
+      "name": "Free - Desert Nomad Warrior Girl (Rigged)",
+      "category": "character",
+      "source": "sketchfab",
+      "uid": "32b1a2978e0b457ebf6245337e0b703d",
+      "fallbackUids": [
+        "b9077e39d117400f877ffba5d0e00764",
+        "67d72ebb04c748c0b9d73e98a4211005"
+      ],
+      "targetResPath": "res://assets/models/characters/npc_nomad_11.glb",
+      "viewerUrl": "https://sketchfab.com/3d-models/none-32b1a2978e0b457ebf6245337e0b703d"
+    },
+    {
+      "id": "sk_npc_1e3307732bbf4453b30f021bfec5bcaf",
+      "name": "Security Guard – Rigged 3D Model",
+      "category": "character",
+      "source": "sketchfab",
+      "uid": "1e3307732bbf4453b30f021bfec5bcaf",
+      "fallbackUids": [
+        "f83cb67bcbc04018aed6ce3bbca11106",
+        "cb10d31cc9764f849962703c04faaccb",
+        "631834aba23f43a482e4de7120d68d19",
+        "2974576efed341d6a163dff11bf4e75a",
+        "ed2d9d3235ff463786fa861f4d3380c7",
+        "fa25a479aa904f1cb601fe98c45f88b9",
+        "e0da154df74b498f9ba7f1bc7d08221b",
+        "f6d423453ede401ea09d8d81c4438ff0"
+      ],
+      "targetResPath": "res://assets/models/characters/npc_guard_12.glb",
+      "viewerUrl": "https://sketchfab.com/3d-models/none-1e3307732bbf4453b30f021bfec5bcaf"
+    },
+    {
+      "id": "sk_npc_25347fad949c425e8408c70d9fe90f3c",
+      "name": "Sci Fi Labor Worker Woman",
+      "category": "character",
+      "source": "sketchfab",
+      "uid": "25347fad949c425e8408c70d9fe90f3c",
+      "fallbackUids": [
+        "83dbd2eadc6a4816b9835562ae7da184",
+        "dba6b80a17824d479bc8be2b71975bd2"
+      ],
+      "targetResPath": "res://assets/models/characters/npc_mechanic_13.glb",
+      "viewerUrl": "https://sketchfab.com/3d-models/none-25347fad949c425e8408c70d9fe90f3c"
+    },
+    {
+      "id": "sk_35eaf9505e13464385404402ad865508",
+      "name": "POLICE CAR - Belgian VW Transporter",
+      "category": "vehicle",
+      "source": "sketchfab",
+      "uid": "35eaf9505e13464385404402ad865508",
+      "fallbackUids": [
+        "9166b13b6ae341f4bfc093edb71d74f4",
+        "8b0f8cc5b4e7416789de968094a56b2e",
+        "c6d52512e32d42abb89466ced4d56c1d",
+        "8c81631fd8d7466a96175364f3f5a683",
+        "116f6a42deb04fd8942e6c632e37901f",
+        "deb4dc75e62346c19c117bf61334eeb5",
+        "5bde9684bf6d40e0902ee8e482ad1063"
+      ],
+      "targetResPath": "res://assets/models/vehicles/police.glb",
+      "viewerUrl": "https://sketchfab.com/3d-models/none-35eaf9505e13464385404402ad865508"
+    },
+    {
+      "id": "sk_828c84b390624f0389287bd036d7dbf5",
+      "name": "Jiotto Caspita F1 Road Car 1989 By Alex.Ka.",
+      "category": "vehicle",
+      "source": "sketchfab",
+      "uid": "828c84b390624f0389287bd036d7dbf5",
+      "fallbackUids": [
+        "8fa21fe97a6042a2a09e0b09fd546b91",
+        "ac3c7013434e403e8faff87948caf422",
+        "de1ffd344c41481892511f7fd332c136",
+        "8810e677eca543a6b840cf67dd064aa4",
+        "505241c829c540a4921533000736904e",
+        "8c04336a4ed84f6f836760db8256f9f0",
+        "1cc15628a00a4739a6b6c01128927c8d",
+        "8568d9d14a994b9cae59499f0dbed21e",
+        "0d9286ebb8cc426e993e1d398b874a34",
+        "d76b94884432422b966d1a7f8815afb5",
+        "747cedadc302451db61deafc85941395"
+      ],
+      "targetResPath": "res://assets/models/vehicles/car_sport.glb",
+      "viewerUrl": "https://sketchfab.com/3d-models/none-828c84b390624f0389287bd036d7dbf5"
+    },
+    {
+      "id": "sk_78f76d386a4341b0b71745bdc50fd5ab",
+      "name": "Oldsmobile Cutlass Supreme Sedan '71",
+      "category": "vehicle",
+      "source": "sketchfab",
+      "uid": "78f76d386a4341b0b71745bdc50fd5ab",
+      "fallbackUids": [
+        "95baa20ebc5d4d2e869f0b549be838fe",
+        "544aa41de67b48cf89f8fcc2bb06e8f4",
+        "e024443136a14f2fbc00e517295ceac6",
+        "632d4eb3ebbd4796b1353e5691c92edd",
+        "8fa21fe97a6042a2a09e0b09fd546b91",
+        "1f50f0d6ec5a493d8e91d7db1106b324",
+        "07bc48134b364d4f8a43d288b3a0282d"
+      ],
+      "targetResPath": "res://assets/models/core_sedan_car.glb",
+      "viewerUrl": "https://sketchfab.com/3d-models/none-78f76d386a4341b0b71745bdc50fd5ab"
+    },
+    {
+      "id": "sk_bb65bdfde2c54007a52dfbe1d91d930d",
+      "name": "Hind Attack Helicopter",
+      "category": "aircraft",
+      "source": "sketchfab",
+      "uid": "bb65bdfde2c54007a52dfbe1d91d930d",
+      "fallbackUids": [
+        "558373489bc145e292342efbe4b982ed",
+        "5bc89e02a58b4ebca7404e5e35da2481",
+        "8980af7152db43f6ba49e93f3950a74e",
+        "c3b58008c46b45048fdd7dd283a3c8c8",
+        "cf00a682505f479a903e9600cce051f7",
+        "9028fe1f38a74a789a023300e034efd3",
+        "1d9d8148ad5c444d97f8dcc0c9e6aaaa",
+        "cdac73e931f6482e86960a326fef73bf",
+        "004d68143e1a4df88e136dbc0a05f181",
+        "c271103cd2f84ed3992baeda6416bbb0",
+        "eae2bf292de84835a2e5c6121be4fdb7",
+        "ab981d28f7124a489cd1b1992b2e467b",
+        "327154ad78154f8f9c0ec7169fd4820c"
+      ],
+      "targetResPath": "res://assets/models/vehicles/heli.glb",
+      "viewerUrl": "https://sketchfab.com/3d-models/none-bb65bdfde2c54007a52dfbe1d91d930d"
+    },
+    {
+      "id": "sk_8fa21fe97a6042a2a09e0b09fd546b91",
+      "name": "BMW M3 Coupe (E30) 1986",
+      "category": "vehicle",
+      "source": "sketchfab",
+      "uid": "8fa21fe97a6042a2a09e0b09fd546b91",
+      "fallbackUids": [
+        "e622086e10a947739c3de39c51abacb2",
+        "de1ffd344c41481892511f7fd332c136",
+        "8810e677eca543a6b840cf67dd064aa4",
+        "505241c829c540a4921533000736904e",
+        "8c04336a4ed84f6f836760db8256f9f0",
+        "1cc15628a00a4739a6b6c01128927c8d",
+        "dd897d7823784bc5893c183c1328e8cb",
+        "de2dd3c49fc8467aa8af0ec934a40c15",
+        "a067132c75f5456daa4f60c4001337d7",
+        "98e4ef048fbb4966887e3cf0efb301b1",
+        "0d9286ebb8cc426e993e1d398b874a34",
+        "75d636ab26b1423ca61ffd0fd758fd0a",
+        "081cf9a708bb4b8b8f14d55b56ffdfe9"
+      ],
+      "targetResPath": "res://assets/models/core_sports_car.glb",
+      "viewerUrl": "https://sketchfab.com/3d-models/none-8fa21fe97a6042a2a09e0b09fd546b91"
+    },
+    {
+      "id": "sk_9166b13b6ae341f4bfc093edb71d74f4",
+      "name": "Police car",
+      "category": "vehicle",
+      "source": "sketchfab",
+      "uid": "9166b13b6ae341f4bfc093edb71d74f4",
+      "fallbackUids": [
+        "8b0f8cc5b4e7416789de968094a56b2e",
+        "c6d52512e32d42abb89466ced4d56c1d",
+        "8c81631fd8d7466a96175364f3f5a683",
+        "116f6a42deb04fd8942e6c632e37901f",
+        "deb4dc75e62346c19c117bf61334eeb5",
+        "5bde9684bf6d40e0902ee8e482ad1063"
+      ],
+      "targetResPath": "res://assets/models/core_police_cruiser.glb",
+      "viewerUrl": "https://sketchfab.com/3d-models/none-9166b13b6ae341f4bfc093edb71d74f4"
+    },
+    {
+      "id": "sk_c82a775089de4eed8efa8fc1355ba258",
+      "name": "4x4 Buggy/ UTV / off-road Cross kart",
+      "category": "vehicle",
+      "source": "sketchfab",
+      "uid": "c82a775089de4eed8efa8fc1355ba258",
+      "fallbackUids": [
+        "54c39c2ecd1548b1b8d2f899374bb268",
+        "85ea85f0c3ce47a5b06e27edeb572a39",
+        "085bd97876a64eacbc041299ac945e9c",
+        "9aa226467cc44702a3e36bf9e87efbc4",
+        "f536a233a3d84735ab4b967f90e212db",
+        "1aa215859f604de1a2df79f5f188a8cd",
+        "983dc960e4c34a2688456b3c31821cd9",
+        "551302336a254e5d9eb50ae52f6d29b4",
+        "4778873e2d8a4f6aa7c6956009864c1c",
+        "3a661ebc42a047e396c77ae214fde459",
+        "059d2459896547358caae4e889462047",
+        "2f6bc2fd38c64a1e96c84ab1d3b9907e",
+        "3c3cfe7efed342f1bbfcf809df5c7902",
+        "4b78b2265ed2493d847c7f368a6b4e5b"
+      ],
+      "targetResPath": "res://assets/models/core_offroad_buggy.glb",
+      "viewerUrl": "https://sketchfab.com/3d-models/none-c82a775089de4eed8efa8fc1355ba258"
+    },
+    {
+      "id": "sk_1fae2b50fbe14d2c98296a2560a38399",
+      "name": "Gmc Sierra Work Truck",
+      "category": "vehicle",
+      "source": "sketchfab",
+      "uid": "1fae2b50fbe14d2c98296a2560a38399",
+      "fallbackUids": [
+        "3fdd9619be2c4e7b809888d08cbdab88",
+        "a030ed2751d645a59525372498228935",
+        "fbeafdb305114e4eb331d1b69d5fe094",
+        "5bde9684bf6d40e0902ee8e482ad1063"
+      ],
+      "targetResPath": "res://assets/models/core_heavy_truck.glb",
+      "viewerUrl": "https://sketchfab.com/3d-models/none-1fae2b50fbe14d2c98296a2560a38399"
+    },
+    {
+      "id": "sk_2d1bef3aa9ae47c5aee26cc3f032ab31",
+      "name": "Sci-FI Sniper Rifle",
+      "category": "weapon",
+      "source": "sketchfab",
+      "uid": "2d1bef3aa9ae47c5aee26cc3f032ab31",
+      "fallbackUids": [
+        "8a1a6552bd4b4466ad6f0bb488b0bcb3",
+        "7f376ee6799d4f48a92689b801a06c49",
+        "50d33435445e439c95e3b36e9d4bd798",
+        "1b91aca44b65417f957d9ec30ce8ee19",
+        "9e8f90bba20b4e3dbfe97d49bfc2b975",
+        "6605ddbf0dd2411690ac58e46213fa80",
+        "339d0f7b21024387853dd926a5d51b50",
+        "07065c43bdb2459ca8faf7a99b075b9b",
+        "384565b1779c450b90397232163e4e6d",
+        "9e82fabf26194896b5ad4a364d864eab",
+        "f32fe06215434fb2a159d29343079a1e",
+        "50b429a92fa54e86a666b4f0ba549fcb",
+        "fb96a663fc4a4246a57ca85de3228c00",
+        "a16768f0ffa24737a4fe324a411cfbd9",
+        "02d49f05e5714ee0b01ae00dbc808fc5"
+      ],
+      "targetResPath": "res://assets/models/weapons/ar.glb",
+      "viewerUrl": "https://sketchfab.com/3d-models/none-2d1bef3aa9ae47c5aee26cc3f032ab31"
+    },
+    {
+      "id": "sk_494788a17a7e4c6d9ea62b43e2730607",
+      "name": "Tree House",
+      "category": "environment",
+      "source": "sketchfab",
+      "uid": "494788a17a7e4c6d9ea62b43e2730607",
+      "fallbackUids": [
+        "a0c01ce35a474545b805c0739806aace",
+        "a0d3931586a14385b6617cf7160aaa47",
+        "d537595db4bf4a60b955b31cde198432",
+        "bc4782005e9646fb9e6e18df61bfd28d",
+        "0bceb4f2d7444809b022ba864ac03df3",
+        "d5e5035dda434b8d9beaa7271f1c85fc",
+        "e215b6fd60ca48ddabaa77373f35176c",
+        "1ab9bf841df04c07b1819be596327629"
+      ],
+      "targetResPath": "res://assets/models/world_building.glb",
+      "viewerUrl": "https://sketchfab.com/3d-models/none-494788a17a7e4c6d9ea62b43e2730607"
+    },
+    {
+      "id": "sk_c25e5fc2bfa54d24a165a8a207c0a6d7",
+      "name": "Tree",
+      "category": "environment",
+      "source": "sketchfab",
+      "uid": "c25e5fc2bfa54d24a165a8a207c0a6d7",
+      "fallbackUids": [
+        "40da979cb23f492583ec89c4196cff4e",
+        "5793911821d04f73926ac4ab1d46727a",
+        "f0f9eb5e6c104bbb8e1f41c97019e6f2",
+        "dbd3f20966de4cae9170413b9c6f891d",
+        "ece69535f7584e099488f65f2072264e",
+        "c4676cdf7715484382400ff63faffd45",
+        "06d5a80a04fc4c5ab552759e9a97d91a",
+        "7ede00c0dfe14574bd8f06ee36020609",
+        "086cb3041cfa4e21a80a93dcfdfe8a9f",
+        "1a18f6f206b14073884e1a9c31c03cbc"
+      ],
+      "targetResPath": "res://assets/models/world_tree.glb",
+      "viewerUrl": "https://sketchfab.com/3d-models/none-c25e5fc2bfa54d24a165a8a207c0a6d7"
+    }
+  ]
+}

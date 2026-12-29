@@ -1,0 +1,45 @@
+[gd_scene load_steps=4 format=3 uid="uid://omnizone_sandy_shores"]
+
+[sub_resource type="StandardMaterial3D" id="Mat_zone_sandy_shores"]
+albedo_color = Color(0.79, 0.62, 0.38, 1)
+roughness = 0.88
+
+[sub_resource type="BoxShape3D" id="Shape_zone_sandy_shores"]
+size = Vector3(6000, 2.0, 6000)
+
+[sub_resource type="PlaneMesh" id="Mesh_zone_sandy_shores"]
+size = Vector2(6000, 6000)
+subdivide_width = 16
+subdivide_depth = 16
+material = SubResource("Mat_zone_sandy_shores")
+
+[node name="Zone_sandy_shores" type="Node3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5000, 0, 5000)
+metadata/zone_name_ar = "شواطئ الرمال"
+metadata/biome = "desert_dunes"
+metadata/danger_level = "high"
+metadata/landmark_ar = "مطار الصحراء المهجور"
+metadata/glb_auto_align_y = 0.0
+
+[node name="GroundBody" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 7
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="GroundBody"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0)
+shape = SubResource("Shape_zone_sandy_shores")
+
+[node name="GroundMesh" type="MeshInstance3D" parent="GroundBody"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+mesh = SubResource("Mesh_zone_sandy_shores")
+
+[node name="LandmarkAnchor" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -18)
+
+[node name="SpawnPoints" type="Node3D" parent="."]
+
+[node name="Spawn_01" type="Marker3D" parent="SpawnPoints"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0.2, 16)
+
+[node name="Spawn_02" type="Marker3D" parent="SpawnPoints"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 0.2, -14)
