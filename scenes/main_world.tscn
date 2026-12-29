@@ -185,37 +185,37 @@ metadata/res_path = "res://assets/models/core_world_map_3.glb"
 metadata/grounded_y_zero = true
 
 [node name="WorldMap_2_core_world_map_2" parent="WorldMaps" groups=["world_maps"] instance=ExtResource("13_glb")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 450, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1000, 0, 0)
 metadata/source_url = "https://sketchfab.com/3d-models/none-14941a37dcbf4efd9c1f1d713aa157de"
 metadata/res_path = "res://assets/models/core_world_map_2.glb"
 metadata/grounded_y_zero = true
 
 [node name="WorldMap_3_core_world_map_1" parent="WorldMaps" groups=["world_maps"] instance=ExtResource("14_glb")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 900, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2000, 0, 0)
 metadata/source_url = "https://sketchfab.com/3d-models/none-31c1ede1fcbd49c7af85825905446ec5"
 metadata/res_path = "res://assets/models/core_world_map_1.glb"
 metadata/grounded_y_zero = true
 
 [node name="WorldMap_4_city_map" parent="WorldMaps" groups=["world_maps"] instance=ExtResource("15_glb")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1350, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1000)
 metadata/source_url = "https://sketchfab.com/3d-models/none-30b694d1a4074855a1116a15a0f75731"
 metadata/res_path = "res://assets/models/world/city.glb"
 metadata/grounded_y_zero = true
 
 [node name="WorldMap_5_core_world_map_4" parent="WorldMaps" groups=["world_maps"] instance=ExtResource("16_glb")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1800, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1000, 0, 1000)
 metadata/source_url = "https://sketchfab.com/3d-models/none-ffd36f67b0c8476eac5788244158394c"
 metadata/res_path = "res://assets/models/core_world_map_4.glb"
 metadata/grounded_y_zero = true
 
 [node name="WorldMap_6_core_building_house" parent="WorldMaps" groups=["world_maps"] instance=ExtResource("17_glb")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2250, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2000, 0, 1000)
 metadata/source_url = "https://sketchfab.com/3d-models/none-494788a17a7e4c6d9ea62b43e2730607"
 metadata/res_path = "res://assets/models/world_building.glb"
 metadata/grounded_y_zero = true
 
 [node name="WorldMap_7_core_palm_tree" parent="WorldMaps" groups=["world_maps"] instance=ExtResource("18_glb")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2700, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2000)
 metadata/source_url = "https://sketchfab.com/3d-models/none-c25e5fc2bfa54d24a165a8a207c0a6d7"
 metadata/res_path = "res://assets/models/world_tree.glb"
 metadata/grounded_y_zero = true
