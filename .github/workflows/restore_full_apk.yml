@@ -1,0 +1,72 @@
+name: Restore Full APK Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: 'Healthy workflow run ID containing full-sized game-apk artifact'
+        required: true
+        type: string
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  restore-release:
+    name: Restore Full APK to Release
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download Full-Sized Artifact from Healthy Run
+        uses: actions/download-artifact@v4
+        with:
+          run-id: ${{ github.event.inputs.run_id }}
+          name: game-apk
+          path: restored_apk
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Select Largest Real APK (>= 30 MB)
+        run: |
+          BEST_APK=$(find restored_apk -type f -name "*.apk" -printf "%s %p
+" | sort -nr | head -n 1 | cut -d' ' -f2-)
+          if [ -z "$BEST_APK" ] || [ ! -f "$BEST_APK" ]; then
+            echo "ERROR: No APK found inside restored artifact"
+            exit 1
+          fi
+          SIZE_BYTES=$(stat -c%s "$BEST_APK")
+          echo "Selected APK: $BEST_APK ($SIZE_BYTES bytes)"
+          if [ "$SIZE_BYTES" -lt 30000000 ]; then
+            echo "ERROR: Artifact APK is smaller than 30 MB ($SIZE_BYTES bytes) — aborting overwrite"
+            exit 1
+          fi
+          mv -f "$BEST_APK" restored_apk/game.apk
+          find restored_apk -type f -name "*.apk" ! -path "restored_apk/game.apk" -delete || true
+          ls -lh restored_apk/game.apk
+
+      - name: Extract Release Tag From export_presets.cfg
+        id: release_meta
+        run: |
+          TAG_VAL="v1.0.0"
+          if [ -f export_presets.cfg ]; then
+            VER=$(grep -E '^version/name="' export_presets.cfg | head -n 1 | sed -E 's/^version\/name="([^"]+)"/\1/' | sed 's/^[vV]//')
+            if [ -n "$VER" ]; then
+              TAG_VAL="v$VER"
+            fi
+          fi
+          echo "tag_name=$TAG_VAL" >> "$GITHUB_OUTPUT"
+
+      - name: Publish Restored Full APK to GitHub Releases
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.release_meta.outputs.tag_name }}
+          name: "Restored Full APK (${{ steps.release_meta.outputs.tag_name }})"
+          body: "Restored full-sized signed Android APK from run #${{ github.event.inputs.run_id }} (OmniGame AI Engine Studio)."
+          make_latest: "true"
+          overwrite_files: "true"
+          fail_on_unmatched_files: true
+          files: restored_apk/game.apk
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
