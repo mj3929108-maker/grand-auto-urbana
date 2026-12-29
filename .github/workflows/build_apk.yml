@@ -30,6 +30,9 @@ jobs:
           mkdir -p assets/models
           if [ -f scripts/fetch_assets_ci.py ] && command -v python3 >/dev/null 2>&1; then
             python3 scripts/fetch_assets_ci.py || true
+          fi
+          if [ -f scripts/fetch_control_icons.py ] && command -v python3 >/dev/null 2>&1; then
+            python3 scripts/fetch_control_icons.py || true
           elif command -v python3 >/dev/null 2>&1; then
             python3 - <<'PY'
           import json, os, shutil, urllib.request
