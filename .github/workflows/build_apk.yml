@@ -16,20 +16,13 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Setup JDK 17
-        uses: actions/setup-java@v4
-        with:
-          java-version: '17'
-          distribution: 'temurin'
-
       - name: Download GLB Models from Manifest
-        continue-on-error: true
         env:
           SKETCHFAB_API_TOKEN: ${{ secrets.SKETCHFAB_API_TOKEN }}
         run: |
           mkdir -p assets/models
           if [ -f scripts/fetch_assets_ci.py ] && command -v python3 >/dev/null 2>&1; then
-            python3 scripts/fetch_assets_ci.py || true
+            python3 scripts/fetch_assets_ci.py
           fi
           if [ -f scripts/fetch_control_icons.py ] && command -v python3 >/dev/null 2>&1; then
             python3 scripts/fetch_control_icons.py || true
@@ -137,6 +130,12 @@ jobs:
           ls -lh assets/models/ || true
           find assets -type f -name "*.glb" -exec ls -lh {} + || true
 
+      - name: Setup JDK 17
+        uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+
       - name: Generate Valid Icon PNG & Debug Keystore
         env:
           KEYSTORE_BASE64: ${{ secrets.GODOT_ANDROID_KEYSTORE_RELEASE_BASE64 }}
@@ -211,15 +210,16 @@ jobs:
           fi
           echo "Found exported APK: $FOUND_APK"
           if [ "$FOUND_APK" != "build/android/game.apk" ] && [ "$FOUND_APK" != "./build/android/game.apk" ] && [ "$FOUND_APK" != "$PWD/build/android/game.apk" ]; then
-            cp -f "$FOUND_APK" build/android/game.apk
+            mv -f "$FOUND_APK" build/android/game.apk
           fi
+          find build/android -maxdepth 1 -type f -name "*.apk" ! -name "game.apk" -delete || true
           ls -lh build/android/game.apk
 
       - name: Upload APK Artifact
         uses: actions/upload-artifact@v4
         with:
           name: game-apk
-          path: build/android/
+          path: build/android/game.apk
           retention-days: 30
 
       - name: Extract Release Version Tag From export_presets.cfg
@@ -257,6 +257,8 @@ jobs:
           name: "GrandAutoUrbana APK ${{ steps.release_meta.outputs.tag_name }} (build ${{ steps.release_meta.outputs.version_code }})"
           body: "Signed Android APK ${{ steps.release_meta.outputs.tag_name }} (versionCode ${{ steps.release_meta.outputs.version_code }}) built by Godot 4.3 + firebelley/godot-export@v5.2.0 (OmniGame AI Engine Studio)."
           make_latest: "true"
+          overwrite_files: "true"
+          fail_on_unmatched_files: true
           files: build/android/game.apk
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
